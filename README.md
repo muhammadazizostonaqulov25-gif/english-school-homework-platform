@@ -1,20 +1,19 @@
 # English School Homework
 
-A responsive, dark-themed multi-school English homework platform prototype.
+Role-switching student, teacher and super-admin prototype with demo login.
 
-## Development
-
-Open `index.html` directly in a browser, or serve the folder:
+## Run
 
 ```bash
 python3 -m http.server 4173
 ```
 
-Then visit `http://localhost:4173`.
+Open `http://localhost:4173`.
 
-## Demo
+## Demo accounts
 
-- Username: `azizjon`
-- Password: `demo1234`
+- Super Admin: `superadmin / demo1234`
+- Teacher: `teacher / demo1234`
+- Student: `student / demo1234`
 
-This initial prototype includes the student dashboard. Authentication, databases, multi-school isolation, teacher tools, and assignment submissions require backend work.
+Use the demo account buttons on the login screen to switch roles.
